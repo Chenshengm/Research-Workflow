@@ -1,0 +1,102 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>橘子海 · 论文色盘</title><style>
+*{box-sizing:border-box}body{font:16px/1.55 Arial,"Microsoft YaHei",sans-serif;max-width:1110px;padding:16px 4% 56px;margin:auto;color:#20383C}
+svg,img{width:100%;display:block;height:auto}header{margin:0 -3.5%}nav{position:sticky;top:0;background:#fff;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px solid #dee8e8;padding:14px 0;z-index:1}
+button,select{font:inherit;cursor:pointer;color:inherit;background:none;border:0;text-align:left;padding:0}button:focus-visible,select:focus-visible{outline:3px solid #46A69E;outline-offset:2px}
+nav button,select{background:#ecfaf7;padding:7px 13px;border-radius:6px}select{border-right:8px solid transparent}nav button[aria-pressed=true]{background:#1C6869;color:white}
+output{margin-left:auto;font-size:14px;color:#1C6869}article{margin:22px 0 30px}h2{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:19px;margin:0 0 12px}small{font-size:13px;color:#50666b}h2 button{margin-left:auto;color:#1c6869;font-weight:400;font-size:14px}
+.row{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}i{display:block;height:65px;margin-bottom:6px;border:1px solid #20383c09}
+b{display:block;font-size:18px}span{color:#50666b;font-size:14px}button:hover b,h2 button:hover{text-decoration:underline}
+figure{margin:20px 0}figcaption{color:#50666b;font-size:15px}input{max-width:190px}
+@media(max-width:710px){.row{grid-template-columns:repeat(3,1fr)}nav button,select{font-size:14px;padding:7px}output{margin-left:0}nav{gap:6px}b{font-size:16px}small{display:none}i{height:54px}}
+@media(max-width:410px){.row{grid-template-columns:repeat(2,1fr)}}
+@media print{nav,h2 button{display:none}article{break-inside:avoid;margin:14px 0}.row{grid-template-columns:repeat(5,1fr)}i{print-color-adjust:exact;height:34px}h2{margin:0}b,span{font-size:12px}}
+
+#card article:first-child .row{grid-template-columns:repeat(2,1fr)}
+#card article:last-child .row{grid-template-columns:repeat(3,1fr)}
+#card article:first-child i{height:94px}figure button{padding:8px 16px;margin:0 6px 8px 0;background:#ECFAF7;border-radius:6px}
+figure button[aria-pressed=true]{background:#1C6869;color:white}
+img[hidden]{display:none} @media(max-width:540px){#card article:last-child .row{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:repeat(2,1fr)}}
+</style><header><svg xmlns="http://www.w3.org/2000/svg" width="1180" height="193" viewBox="0 0 1180 193"><rect x="0" y="0" width="1180" height="873" rx="0" fill="#ffffff" stroke="none" stroke-width="1"/><text x="47" y="66" font-family="Microsoft YaHei" font-size="45" text-anchor="start" font-weight="700" fill="#20383C">橘子海</text><text x="49" y="109" font-family="Georgia" font-size="36" text-anchor="start" font-weight="400" fill="#20383C">Tangerine Sea</text><text x="49" y="154" font-family="Microsoft YaHei" font-size="18" text-anchor="start" font-weight="400" fill="#20383C">论文色盘    /    10 + 35 COLORS    ·    HEX / sRGB</text><defs><clipPath id="ocean"><rect x="498" y="18" width="634" height="155"/></clipPath></defs><g clip-path="url(#ocean)"><circle cx="915" cy="104" r="78" fill="#F5AF82" opacity="0.14"/><circle cx="915" cy="104" r="65" fill="#F5AF82" opacity="0.35"/><circle cx="915" cy="104" r="53" fill="#F5AF82" opacity="1"/><path d="M498 131 Q580 105 690 120 T916 112 T1132 111 L1132 173 L498 173 Z" fill="#ABCFE1" opacity="1"/><path d="M498 143 Q594 121 722 132 T925 124 T1132 122 L1132 173 L498 173 Z" fill="#B9D8CB" opacity="1"/><path d="M498 149 Q571 132 729 145 T935 136 T1132 139 L1132 173 L498 173 Z" fill="#7BCEC5" opacity="1"/><path d="M498 159 Q592 182 744 158 T985 155 T1132 153 L1132 173 L498 173 Z" fill="#1C6869" opacity="0.66"/><path d="M498 172 Q612 150 780 169 T955 164 T1132 167 L1132 173 L498 173 Z" fill="#1C6869" opacity="1"/><rect x="874" y="115" width="74" height="2.5" rx="1.2" fill="#F5AF82" stroke="none" stroke-width="1"/><rect x="897" y="121" width="52" height="2.5" rx="1.2" fill="white" stroke="none" stroke-width="1"/><rect x="879" y="127" width="48" height="2.5" rx="1.2" fill="#F5AF82" stroke="none" stroke-width="1"/><rect x="904" y="133" width="43" height="2.5" rx="1.2" fill="white" stroke="none" stroke-width="1"/><rect x="891" y="140" width="29" height="2.5" rx="1.2" fill="#F5AF82" stroke="none" stroke-width="1"/><rect x="896" y="145" width="38" height="2.5" rx="1.2" fill="white" stroke="none" stroke-width="1"/><rect x="908" y="152" width="19" height="2.5" rx="1.2" fill="white" stroke="none" stroke-width="1"/></g></svg></header><nav aria-label="色盘">
+<button aria-pressed="true" data-tab="card">精简 10 色</button>
+<button aria-pressed="false" data-tab="full">完整 35 色</button>
+<select id="format" aria-label="复制格式"><option>HEX</option><option>RGB</option></select>
+<output aria-live="polite" id="msg">点击色块复制色值</output></nav>
+<section id="card">
+<article><h2>01　双主色 <small>优先用于两组比较</small><button data-row="0">复制整组</button></h2><div class="row">
+<button data-hex="#7BCEC5"><i style="background:#7BCEC5"></i><b>#7BCEC5</b><span>A　海盐青</span></button>
+<button data-hex="#F5AF82"><i style="background:#F5AF82"></i><b>#F5AF82</b><span>B　杏橙</span></button></div></article>
+<article><h2>02　分类辅助色 <small>与主色搭配，可扩展到七组</small><button data-row="1">复制整组</button></h2><div class="row">
+<button data-hex="#C8C3DE"><i style="background:#C8C3DE"></i><b>#C8C3DE</b><span>C　暮霭紫</span></button>
+<button data-hex="#EAD39E"><i style="background:#EAD39E"></i><b>#EAD39E</b><span>D　细沙金</span></button>
+<button data-hex="#ABCFE1"><i style="background:#ABCFE1"></i><b>#ABCFE1</b><span>E　浅湾蓝</span></button>
+<button data-hex="#E2C1B5"><i style="background:#E2C1B5"></i><b>#E2C1B5</b><span>F　贝壳棕</span></button>
+<button data-hex="#B9D8CB"><i style="background:#B9D8CB"></i><b>#B9D8CB</b><span>G　海沫绿</span></button></div></article>
+<article><h2>03　线条与文字 <small>实线、虚线与文字</small><button data-row="2">复制整组</button></h2><div class="row">
+<button data-hex="#1C6869"><i style="background:#1C6869"></i><b>#1C6869</b><span>深海青</span></button>
+<button data-hex="#994822"><i style="background:#994822"></i><b>#994822</b><span>赤陶橙</span></button>
+<button data-hex="#20383C"><i style="background:#20383C"></i><b>#20383C</b><span>墨青</span></button></div></article></section>
+<section id="full" hidden>
+<article><h2>01　海盐青 <small>SEA GLASS　·　实线与圆点</small><button data-row="0">复制整组</button></h2><div class="row">
+<button data-hex="#ECFAF7"><i style="background:#ECFAF7"></i><b>#ECFAF7</b><span>浅底</span></button>
+<button data-hex="#C9EEE8"><i style="background:#C9EEE8"></i><b>#C9EEE8</b><span>浅填充</span></button>
+<button data-hex="#7BCEC5"><i style="background:#7BCEC5"></i><b>#7BCEC5</b><span>主色</span></button>
+<button data-hex="#46A69F"><i style="background:#46A69F"></i><b>#46A69F</b><span>描边</span></button>
+<button data-hex="#1C6869"><i style="background:#1C6869"></i><b>#1C6869</b><span>深线条</span></button></div></article>
+<article><h2>02　杏橙 <small>APRICOT　·　虚线与方块</small><button data-row="1">复制整组</button></h2><div class="row">
+<button data-hex="#FFF5E9"><i style="background:#FFF5E9"></i><b>#FFF5E9</b><span>浅底</span></button>
+<button data-hex="#FFE0BF"><i style="background:#FFE0BF"></i><b>#FFE0BF</b><span>浅填充</span></button>
+<button data-hex="#F5AF82"><i style="background:#F5AF82"></i><b>#F5AF82</b><span>主色</span></button>
+<button data-hex="#D87946"><i style="background:#D87946"></i><b>#D87946</b><span>描边</span></button>
+<button data-hex="#994822"><i style="background:#994822"></i><b>#994822</b><span>深线条</span></button></div></article>
+<article><h2>03　辅助填充 <small>SECONDARY FILLS　·　多组比较时按需选用</small><button data-row="2">复制整组</button></h2><div class="row">
+<button data-hex="#ABCFE1"><i style="background:#ABCFE1"></i><b>#ABCFE1</b><span>浅湾蓝</span></button>
+<button data-hex="#B9D8CB"><i style="background:#B9D8CB"></i><b>#B9D8CB</b><span>海沫绿</span></button>
+<button data-hex="#C8C3DE"><i style="background:#C8C3DE"></i><b>#C8C3DE</b><span>暮霭紫</span></button>
+<button data-hex="#EAD39E"><i style="background:#EAD39E"></i><b>#EAD39E</b><span>细沙金</span></button>
+<button data-hex="#E2C1B5"><i style="background:#E2C1B5"></i><b>#E2C1B5</b><span>贝壳棕</span></button></div></article>
+<article><h2>04　辅助线色 <small>SECONDARY LINES　·　与上排的五组颜色一一对应</small><button data-row="3">复制整组</button></h2><div class="row">
+<button data-hex="#4F748F"><i style="background:#4F748F"></i><b>#4F748F</b><span>湾蓝</span></button>
+<button data-hex="#557965"><i style="background:#557965"></i><b>#557965</b><span>松绿</span></button>
+<button data-hex="#776993"><i style="background:#776993"></i><b>#776993</b><span>暮紫</span></button>
+<button data-hex="#916C2F"><i style="background:#916C2F"></i><b>#916C2F</b><span>沙金</span></button>
+<button data-hex="#995F50"><i style="background:#995F50"></i><b>#995F50</b><span>贝棕</span></button></div></article>
+<article><h2>05　文字与中性 <small>NEUTRALS　·　白底排版</small><button data-row="4">复制整组</button></h2><div class="row">
+<button data-hex="#20383C"><i style="background:#20383C"></i><b>#20383C</b><span>正文与轴标</span></button>
+<button data-hex="#50666B"><i style="background:#50666B"></i><b>#50666B</b><span>次级文字</span></button>
+<button data-hex="#819598"><i style="background:#819598"></i><b>#819598</b><span>箭头与连线</span></button>
+<button data-hex="#DEE8E8"><i style="background:#DEE8E8"></i><b>#DEE8E8</b><span>网格分隔</span></button>
+<button data-hex="#FFFFFF"><i style="background:#FFFFFF"></i><b>#FFFFFF</b><span>白色画布</span></button></div></article>
+<article><h2>06　单向色阶 <small>SEQUENTIAL　·　强度、概率、计数</small><button data-row="5">复制整组</button></h2><div class="row">
+<button data-hex="#F1F8F8"><i style="background:#F1F8F8"></i><b>#F1F8F8</b><span>低值</span></button>
+<button data-hex="#C8EAE5"><i style="background:#C8EAE5"></i><b>#C8EAE5</b><span>偏低</span></button>
+<button data-hex="#84CDC8"><i style="background:#84CDC8"></i><b>#84CDC8</b><span>中值</span></button>
+<button data-hex="#389997"><i style="background:#389997"></i><b>#389997</b><span>偏高</span></button>
+<button data-hex="#155665"><i style="background:#155665"></i><b>#155665</b><span>高值</span></button></div></article>
+<article><h2>07　双向色阶 <small>DIVERGING　·　以零为中心的差值与相关性</small><button data-row="6">复制整组</button></h2><div class="row">
+<button data-hex="#247778"><i style="background:#247778"></i><b>#247778</b><span>负向强</span></button>
+<button data-hex="#A6DFD6"><i style="background:#A6DFD6"></i><b>#A6DFD6</b><span>负向弱</span></button>
+<button data-hex="#FBFAF6"><i style="background:#FBFAF6"></i><b>#FBFAF6</b><span>零点</span></button>
+<button data-hex="#FACBA4"><i style="background:#FACBA4"></i><b>#FACBA4</b><span>正向弱</span></button>
+<button data-hex="#B8572D"><i style="background:#B8572D"></i><b>#B8572D</b><span>正向强</span></button></div></article></section>
+<script>
+const msg=document.querySelector('#msg'),fmt=document.querySelector('#format');
+const buttons=[...document.querySelectorAll('[data-hex]')];
+function code(btn){const c=btn.dataset.hex;return fmt.value==='HEX'?c:c.slice(1).match(/../g).map(x=>parseInt(x,16))}
+fmt.onchange=()=>{for(const b of buttons)b.querySelector('b').textContent=String(code(b));msg.textContent='点击色块复制色值'};
+async function copy(value,name){
+try{await navigator.clipboard.writeText(value);msg.textContent='已复制 '+name}
+catch(e){msg.textContent='手动复制 ';const ip=document.createElement('input');ip.value=value;ip.readOnly=true;msg.append(ip);ip.select();if(document.execCommand('copy'))msg.textContent='已复制 '+name}
+}
+for(const b of buttons)b.onclick=()=>copy(String(code(b)),String(code(b)));
+document.querySelectorAll('[data-row]').forEach(b=>b.onclick=()=>copy(JSON.stringify([...b.closest('article').querySelectorAll('[data-hex]')].map(code)),'该组色值'));
+
+const tabs = document.querySelectorAll('[data-tab]');
+tabs.forEach(button => button.onclick = () => {
+    for (const tab of tabs) {
+        document.getElementById(tab.dataset.tab).hidden = tab !== button;
+        tab.setAttribute('aria-pressed', String(tab === button));
+    }
+    msg.textContent = '点击色块复制色值';
+    window.scrollTo(0,0);
+});
+</script></html>
