@@ -1,0 +1,18 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Local settings and generated research outputs
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+runs/
+checkpoints/
+wandb/
+generated/
